@@ -1,0 +1,5 @@
+import Link from "next/link";
+
+export default function AccessibilityPage() {
+  return <div className="shell" style={{ maxWidth: 860 }}><header className="page-heading"><span className="eyebrow">Access for everyone</span><h1 className="display">Accessibility is part of the work.</h1><p className="body-copy">Haven is designed toward WCAG 2.2 AA for core journeys. Automated checks and keyboard review help, but they do not establish full conformance.</p></header><div className="panel"><h2 className="subheading">Current patterns</h2><ul><li>Semantic headings, landmarks and skip navigation.</li><li>Visible focus, persistent labels and text alongside status color.</li><li>Reduced motion support and optional sound that is off by default.</li><li>Keyboard-operable forms, tours and help drawer controls.</li><li>Responsive layouts that avoid fixed-width content on small screens.</li></ul><h2 className="subheading">Tell us about an access barrier</h2><p>Send a support ticket using the Accessibility category so the team can review the page and interaction involved.</p><Link className="button" href="/support">Contact support</Link></div></div>;
+}
