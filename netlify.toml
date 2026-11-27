@@ -1,0 +1,6 @@
+[build]
+  command = "pnpm run db:migrate:run && pnpm run db:seed:public && pnpm run build"
+  publish = ".next"
+
+[build.environment]
+  NODE_VERSION = "22"

@@ -1,0 +1,12 @@
+node_modules/
+.next/
+.local/
+.env*
+!.env.example
+.netlify/
+coverage/
+dist/
+out/
+*.log
+.DS_Store
+Thumbs.db
